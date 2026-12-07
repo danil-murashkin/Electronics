@@ -22,5 +22,6 @@ fill_*.py
 !Software/**/*.py
 _cache/
 __pycache__/
+*.bak*
 
 .git-user
